@@ -1,0 +1,18 @@
+{
+  "manifestType": "minecraftModpack",
+  "manifestVersion": 1,
+  "name": "OmniCore: Frontier Protocol",
+  "version": "1.0.0",
+  "author": "EnderDevelopment",
+  "files": [],
+  "overrides": "overrides",
+  "minecraft": {
+    "version": "26.3",
+    "modLoaders": [
+      {
+        "id": "fabric-26.3",
+        "primary": true
+      }
+    ]
+  }
+}
